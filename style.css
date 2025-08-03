@@ -1,0 +1,102 @@
+body{
+    background-color: rgba(127, 255, 255, 0.658);
+}
+
+#powitanie{
+    background-color: rgba(0, 4, 255, 0.397);
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+}
+#Minecrafcie:hover{
+    color:aquamarine;
+    background-color: white;
+    font-size: 500px;
+    transition-duration: 6s;
+}
+
+.zdięcia{
+    width: 400px;
+    height: 250px;
+    transition-duration: 2s;
+}
+
+.zdięcia:hover{
+    width: 600px;
+    height: 450px;
+    transition-duration: 2s;
+}
+
+.zdięcia2{
+    width: 400px;
+    height: 250px;
+    transition-duration: 2s;
+
+}
+
+.zdięcia2:hover{
+    width: 400px;
+    height: 250px;
+    transition-duration: 2s;
+}
+
+.film{
+    width: 400px;
+    height: 250px;
+    transition-duration: 2s;
+}
+
+.film:hover{
+    width: 600px;
+    height: 450px;
+    transition-duration: 2s;
+
+
+
+
+}
+
+
+
+
+
+
+
+#discord{
+    width: 200;
+    transition-duration: 3s;
+}
+
+#discord:hover{
+    width: 300px;
+    transition-duration: 3s;
+    rotate: 1800deg;
+
+
+
+}
+
+#Nawigacja{
+    width:100%;
+    background-color:black;
+    display:flex;
+    justify-content:space-around;
+    font-size:30px;
+}
+
+
+#Nawigacja a{
+    color: aquamarine;
+    text-decoration: none;
+
+
+
+
+}
+
+#Nawigacja a:hover{
+color: rgb(0, 255, 34);
+text-decoration: none ;
+background-color: rgb(0, 38, 255);
+transition-duration: 0.4
+border-radius: ;
+}
